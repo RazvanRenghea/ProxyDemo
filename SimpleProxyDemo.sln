@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36705.20 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimpleProxyDemo", "SimpleProxyDemo\SimpleProxyDemo.csproj", "{D461090A-333F-4548-91FC-131EFFB77D24}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D461090A-333F-4548-91FC-131EFFB77D24}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D461090A-333F-4548-91FC-131EFFB77D24}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D461090A-333F-4548-91FC-131EFFB77D24}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D461090A-333F-4548-91FC-131EFFB77D24}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8A120709-F04C-462F-A848-EE554A319401}
+	EndGlobalSection
+EndGlobal
